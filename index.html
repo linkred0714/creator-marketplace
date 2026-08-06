@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Creator Market</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header class="hero">
+        <nav class="nav">
+            <div class="brand">Creator Market</div>
+            <div class="nav-links">
+                <a href="#marketplace">Creators</a>
+                <a href="#dashboard">Dashboard</a>
+                <a href="#contact">Contact</a>
+                <button id="logoutBtn" class="btn secondary hidden">Log out</button>
+            </div>
+        </nav>
+
+        <div class="hero-content">
+            <div>
+                <p class="eyebrow">Sell, connect, and grow</p>
+                <h1>Create your own page, upload videos, and sell directly to buyers.</h1>
+                <p class="hero-text">Every signed-up creator gets a public profile where visitors can browse products, watch videos, start a chat, and buy instantly.</p>
+            </div>
+            <div class="hero-card">
+                <h3>Create your account</h3>
+                <form id="signupForm" class="form-card">
+                    <label>
+                        Full name
+                        <input id="signupName" type="text" placeholder="Your name" required>
+                    </label>
+                    <label>
+                        Email
+                        <input id="signupEmail" type="email" placeholder="you@example.com" required>
+                    </label>
+                    <label>
+                        Password
+                        <input id="signupPassword" type="password" placeholder="Create a password" required>
+                    </label>
+                    <label>
+                        What do you sell?
+                        <input id="signupBio" type="text" placeholder="Music, merch, courses..." required>
+                    </label>
+                    <label>
+                        Location
+                        <input id="signupLocation" type="text" placeholder="Los Angeles, CA">
+                    </label>
+                    <label>
+                        Profile photo
+                        <input id="signupAvatar" type="file" accept="image/*">
+                    </label>
+                    <button type="submit" class="btn primary">Create account</button>
+                </form>
+
+                <form id="loginForm" class="form-card">
+                    <label>
+                        Email
+                        <input id="loginEmail" type="email" placeholder="your@email.com" required>
+                    </label>
+                    <label>
+                        Password
+                        <input id="loginPassword" type="password" placeholder="Your password" required>
+                    </label>
+                    <button type="submit" class="btn secondary">Log in</button>
+                </form>
+                <p id="authMessage" class="message"></p>
+            </div>
+        </div>
+    </header>
+
+    <main class="page">
+        <section id="marketplace" class="section">
+            <div class="section-head">
+                <h2>Creator marketplace</h2>
+                <p>Browse creators, visit their page, chat with them, and start a business conversation.</p>
+            </div>
+            <div id="creatorGrid" class="grid"></div>
+        </section>
+
+        <section id="dashboard" class="section hidden" data-section="dashboard">
+            <h2>Your creator dashboard</h2>
+            <div class="dashboard-grid">
+                <form id="listingForm" class="card form-card">
+                    <h3>Post a product or service</h3>
+                    <label>
+                        Product title
+                        <input id="listingTitle" type="text" placeholder="Custom hoodie" required>
+                    </label>
+                    <label>
+                        Price
+                        <input id="listingPrice" type="number" min="0" step="0.01" placeholder="39.99" required>
+                    </label>
+                    <label>
+                        Video of what you are selling
+                        <input id="listingVideo" type="file" accept="video/*">
+                    </label>
+                    <label>
+                        Cover image
+                        <input id="listingImage" type="file" accept="image/*">
+                    </label>
+                    <label>
+                        Description
+                        <textarea id="listingDescription" rows="4" placeholder="Tell buyers what makes this special..."></textarea>
+                    </label>
+                    <button type="submit" class="btn primary">Publish listing</button>
+                    <p id="listingMessage" class="message"></p>
+                </form>
+
+                <div class="card">
+                    <h3>Your public page preview</h3>
+                    <div id="profilePreview"></div>
+                </div>
+            </div>
+        </section>
+
+        <section class="section">
+            <h2>How it works</h2>
+            <div class="grid">
+                <article class="card">
+                    <h3>1. Create an account</h3>
+                    <p>Sign up in seconds and set up your creator profile.</p>
+                </article>
+                <article class="card">
+                    <h3>2. Upload video listings</h3>
+                    <p>Show buyers what you are selling through short videos and descriptions.</p>
+                </article>
+                <article class="card">
+                    <h3>3. Chat and sell</h3>
+                    <p>Visitors can message you directly and buy instantly from your page.</p>
+                </article>
+            </div>
+        </section>
+    </main>
+
+    <footer id="contact" class="footer">
+        <h2>Contact</h2>
+        <p>Email: support@creatormarket.com</p>
+        <p>Build partnerships, close deals, and grow your brand.</p>
+    </footer>
+
+    <div id="profileModal" class="modal hidden">
+        <div class="modal-content">
+            <button id="closeModal" class="modal-close" type="button">×</button>
+            <div id="profileContent"></div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

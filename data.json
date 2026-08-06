@@ -1,0 +1,26 @@
+{
+  "users": [
+    {
+      "id": 1,
+      "name": "Chris",
+      "email": "chris@example.com",
+      "password": "123456",
+      "bio": "Video creator, merch seller, and business connector.",
+      "specialty": "Music, merch, and content deals",
+      "location": "Los Angeles, CA",
+      "avatar": "",
+      "listings": [
+        {
+          "id": 1,
+          "title": "Limited hoodie",
+          "price": 39.99,
+          "description": "A premium hoodie for creators and fans.",
+          "videoUrl": "https://www.w3schools.com/html/mov_bbb.mp4",
+          "imageUrl": ""
+        }
+      ]
+    }
+  ],
+  "chats": {},
+  "purchases": []
+}
